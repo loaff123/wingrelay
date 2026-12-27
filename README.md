@@ -1,6 +1,6 @@
 # WingRelay
 
-[简体中文](#简体中文)
+[Open WingRelay](https://loaff123.github.io/wingrelay/) · [简体中文](#简体中文)
 
 Boots finishes one second before Encore begins. Crossing from West to Loft takes 22 seconds. A costume plot that counts simultaneous changes misses that conflict.
 
