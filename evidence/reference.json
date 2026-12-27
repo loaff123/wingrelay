@@ -1,0 +1,10 @@
+{
+  "seed": 20261227,
+  "random": 1600,
+  "fixtures": 9,
+  "passed": 1609,
+  "maxHands": 8,
+  "feasiblePartitions": 133501,
+  "withTransfers": 852,
+  "mutationsRejected": 18
+}

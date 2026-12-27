@@ -1,0 +1,2930 @@
+{
+  "node": "v24.22.3",
+  "cpu": "AMD EPYC 9V74 80-Core Processor",
+  "platform": "linux",
+  "stress": {
+    "mixed": {
+      "optimal": {
+        "crew": 20,
+        "walk": 2188,
+        "slack": 27,
+        "ms": 280.547,
+        "rssKiB": 44236
+      },
+      "greedy": {
+        "crew": 20,
+        "walk": 2450,
+        "slack": 19,
+        "ms": 21.078,
+        "rssKiB": 41164
+      },
+      "overlap": {
+        "crew": 15,
+        "ms": 10.984,
+        "rssKiB": 33224
+      }
+    },
+    "dense": {
+      "optimal": {
+        "crew": 2,
+        "walk": 8216,
+        "slack": 80,
+        "ms": 68.388,
+        "rssKiB": 44564
+      },
+      "greedy": {
+        "crew": 2,
+        "walk": 4838,
+        "slack": 25,
+        "ms": 20.632,
+        "rssKiB": 41036
+      },
+      "overlap": {
+        "crew": 1,
+        "ms": 8.012,
+        "rssKiB": 35404
+      }
+    },
+    "simultaneous": {
+      "optimal": {
+        "crew": 400,
+        "walk": 0,
+        "slack": null,
+        "ms": 52.063,
+        "rssKiB": 43716
+      },
+      "greedy": {
+        "crew": 400,
+        "walk": 0,
+        "slack": null,
+        "ms": 30.651,
+        "rssKiB": 41804
+      },
+      "overlap": {
+        "crew": 400,
+        "ms": 3.765,
+        "rssKiB": 31948
+      }
+    }
+  },
+  "summary": {
+    "fewer": 7,
+    "tiedCrew": 143,
+    "allTied": 1,
+    "overlapShort": 140,
+    "moreWalking": 44,
+    "lessSlack": 2
+  },
+  "paired": [
+    {
+      "seed": 700,
+      "greedy": {
+        "crew": 13,
+        "walk": 217,
+        "slack": 20,
+        "ms": 6.399
+      },
+      "overlap": {
+        "crew": 10,
+        "ms": 0.708
+      },
+      "optimal": {
+        "crew": 13,
+        "walk": 200,
+        "slack": 20,
+        "ms": 27.03
+      }
+    },
+    {
+      "seed": 701,
+      "overlap": {
+        "crew": 11,
+        "ms": 0.152
+      },
+      "optimal": {
+        "crew": 17,
+        "walk": 337,
+        "slack": 50,
+        "ms": 43.994
+      },
+      "greedy": {
+        "crew": 17,
+        "walk": 668,
+        "slack": 19,
+        "ms": 0.787
+      }
+    },
+    {
+      "seed": 702,
+      "optimal": {
+        "crew": 20,
+        "walk": 442,
+        "slack": 33,
+        "ms": 8.001
+      },
+      "greedy": {
+        "crew": 20,
+        "walk": 356,
+        "slack": 24,
+        "ms": 0.532
+      },
+      "overlap": {
+        "crew": 13,
+        "ms": 0.039
+      }
+    },
+    {
+      "seed": 703,
+      "greedy": {
+        "crew": 15,
+        "walk": 137,
+        "slack": 35,
+        "ms": 0.774
+      },
+      "overlap": {
+        "crew": 9,
+        "ms": 0.076
+      },
+      "optimal": {
+        "crew": 15,
+        "walk": 146,
+        "slack": 48,
+        "ms": 5.015
+      }
+    },
+    {
+      "seed": 704,
+      "overlap": {
+        "crew": 13,
+        "ms": 0.109
+      },
+      "optimal": {
+        "crew": 15,
+        "walk": 358,
+        "slack": 31,
+        "ms": 2.87
+      },
+      "greedy": {
+        "crew": 15,
+        "walk": 405,
+        "slack": 0,
+        "ms": 0.302
+      }
+    },
+    {
+      "seed": 705,
+      "optimal": {
+        "crew": 13,
+        "walk": 271,
+        "slack": 1,
+        "ms": 1.133
+      },
+      "greedy": {
+        "crew": 13,
+        "walk": 289,
+        "slack": 1,
+        "ms": 2.33
+      },
+      "overlap": {
+        "crew": 11,
+        "ms": 0.073
+      }
+    },
+    {
+      "seed": 706,
+      "greedy": {
+        "crew": 11,
+        "walk": 400,
+        "slack": 5,
+        "ms": 0.307
+      },
+      "overlap": {
+        "crew": 10,
+        "ms": 0.258
+      },
+      "optimal": {
+        "crew": 11,
+        "walk": 502,
+        "slack": 17,
+        "ms": 3.376
+      }
+    },
+    {
+      "seed": 707,
+      "overlap": {
+        "crew": 11,
+        "ms": 0.065
+      },
+      "optimal": {
+        "crew": 11,
+        "walk": 121,
+        "slack": 4,
+        "ms": 2.007
+      },
+      "greedy": {
+        "crew": 11,
+        "walk": 128,
+        "slack": 4,
+        "ms": 0.557
+      }
+    },
+    {
+      "seed": 708,
+      "optimal": {
+        "crew": 13,
+        "walk": 251,
+        "slack": 13,
+        "ms": 1.136
+      },
+      "greedy": {
+        "crew": 13,
+        "walk": 378,
+        "slack": 6,
+        "ms": 0.339
+      },
+      "overlap": {
+        "crew": 13,
+        "ms": 0.053
+      }
+    },
+    {
+      "seed": 709,
+      "greedy": {
+        "crew": 12,
+        "walk": 433,
+        "slack": 5,
+        "ms": 0.227
+      },
+      "overlap": {
+        "crew": 8,
+        "ms": 0.044
+      },
+      "optimal": {
+        "crew": 12,
+        "walk": 288,
+        "slack": 14,
+        "ms": 1.075
+      }
+    },
+    {
+      "seed": 710,
+      "overlap": {
+        "crew": 8,
+        "ms": 0.117
+      },
+      "optimal": {
+        "crew": 14,
+        "walk": 104,
+        "slack": 36,
+        "ms": 1.382
+      },
+      "greedy": {
+        "crew": 14,
+        "walk": 101,
+        "slack": 19,
+        "ms": 0.437
+      }
+    },
+    {
+      "seed": 711,
+      "optimal": {
+        "crew": 15,
+        "walk": 168,
+        "slack": 32,
+        "ms": 1.178
+      },
+      "greedy": {
+        "crew": 15,
+        "walk": 183,
+        "slack": 10,
+        "ms": 0.284
+      },
+      "overlap": {
+        "crew": 11,
+        "ms": 0.03
+      }
+    },
+    {
+      "seed": 712,
+      "greedy": {
+        "crew": 14,
+        "walk": 444,
+        "slack": 14,
+        "ms": 0.281
+      },
+      "overlap": {
+        "crew": 11,
+        "ms": 0.026
+      },
+      "optimal": {
+        "crew": 14,
+        "walk": 421,
+        "slack": 19,
+        "ms": 0.923
+      }
+    },
+    {
+      "seed": 713,
+      "overlap": {
+        "crew": 11,
+        "ms": 0.031
+      },
+      "optimal": {
+        "crew": 13,
+        "walk": 188,
+        "slack": 19,
+        "ms": 1.262
+      },
+      "greedy": {
+        "crew": 13,
+        "walk": 197,
+        "slack": 10,
+        "ms": 0.262
+      }
+    },
+    {
+      "seed": 714,
+      "optimal": {
+        "crew": 12,
+        "walk": 271,
+        "slack": 27,
+        "ms": 1.056
+      },
+      "greedy": {
+        "crew": 12,
+        "walk": 266,
+        "slack": 11,
+        "ms": 0.342
+      },
+      "overlap": {
+        "crew": 9,
+        "ms": 0.029
+      }
+    },
+    {
+      "seed": 715,
+      "greedy": {
+        "crew": 17,
+        "walk": 84,
+        "slack": 13,
+        "ms": 0.228
+      },
+      "overlap": {
+        "crew": 13,
+        "ms": 0.025
+      },
+      "optimal": {
+        "crew": 16,
+        "walk": 149,
+        "slack": 12,
+        "ms": 1.137
+      }
+    },
+    {
+      "seed": 716,
+      "overlap": {
+        "crew": 14,
+        "ms": 0.023
+      },
+      "optimal": {
+        "crew": 15,
+        "walk": 139,
+        "slack": 13,
+        "ms": 1.08
+      },
+      "greedy": {
+        "crew": 15,
+        "walk": 144,
+        "slack": 13,
+        "ms": 0.254
+      }
+    },
+    {
+      "seed": 717,
+      "optimal": {
+        "crew": 18,
+        "walk": 192,
+        "slack": 24,
+        "ms": 1.473
+      },
+      "greedy": {
+        "crew": 18,
+        "walk": 252,
+        "slack": 18,
+        "ms": 0.402
+      },
+      "overlap": {
+        "crew": 14,
+        "ms": 0.046
+      }
+    },
+    {
+      "seed": 718,
+      "greedy": {
+        "crew": 13,
+        "walk": 192,
+        "slack": 16,
+        "ms": 0.226
+      },
+      "overlap": {
+        "crew": 9,
+        "ms": 0.089
+      },
+      "optimal": {
+        "crew": 13,
+        "walk": 198,
+        "slack": 26,
+        "ms": 1.322
+      }
+    },
+    {
+      "seed": 719,
+      "overlap": {
+        "crew": 8,
+        "ms": 0.261
+      },
+      "optimal": {
+        "crew": 13,
+        "walk": 354,
+        "slack": 20,
+        "ms": 1.01
+      },
+      "greedy": {
+        "crew": 13,
+        "walk": 382,
+        "slack": 17,
+        "ms": 0.223
+      }
+    },
+    {
+      "seed": 720,
+      "optimal": {
+        "crew": 14,
+        "walk": 198,
+        "slack": 18,
+        "ms": 1.123
+      },
+      "greedy": {
+        "crew": 14,
+        "walk": 198,
+        "slack": 18,
+        "ms": 0.246
+      },
+      "overlap": {
+        "crew": 11,
+        "ms": 0.018
+      }
+    },
+    {
+      "seed": 721,
+      "greedy": {
+        "crew": 21,
+        "walk": 183,
+        "slack": 17,
+        "ms": 0.221
+      },
+      "overlap": {
+        "crew": 16,
+        "ms": 0.061
+      },
+      "optimal": {
+        "crew": 21,
+        "walk": 47,
+        "slack": 22,
+        "ms": 0.994
+      }
+    },
+    {
+      "seed": 722,
+      "overlap": {
+        "crew": 12,
+        "ms": 0.013
+      },
+      "optimal": {
+        "crew": 22,
+        "walk": 48,
+        "slack": 23,
+        "ms": 1.087
+      },
+      "greedy": {
+        "crew": 22,
+        "walk": 188,
+        "slack": 23,
+        "ms": 0.22
+      }
+    },
+    {
+      "seed": 723,
+      "optimal": {
+        "crew": 18,
+        "walk": 305,
+        "slack": 22,
+        "ms": 1.074
+      },
+      "greedy": {
+        "crew": 18,
+        "walk": 393,
+        "slack": 22,
+        "ms": 0.505
+      },
+      "overlap": {
+        "crew": 15,
+        "ms": 0.013
+      }
+    },
+    {
+      "seed": 724,
+      "greedy": {
+        "crew": 20,
+        "walk": 332,
+        "slack": 20,
+        "ms": 0.274
+      },
+      "overlap": {
+        "crew": 14,
+        "ms": 0.013
+      },
+      "optimal": {
+        "crew": 20,
+        "walk": 342,
+        "slack": 34,
+        "ms": 1.357
+      }
+    },
+    {
+      "seed": 725,
+      "overlap": {
+        "crew": 8,
+        "ms": 0.015
+      },
+      "optimal": {
+        "crew": 12,
+        "walk": 117,
+        "slack": 41,
+        "ms": 1.138
+      },
+      "greedy": {
+        "crew": 12,
+        "walk": 276,
+        "slack": 23,
+        "ms": 0.218
+      }
+    },
+    {
+      "seed": 726,
+      "optimal": {
+        "crew": 12,
+        "walk": 348,
+        "slack": 0,
+        "ms": 1.103
+      },
+      "greedy": {
+        "crew": 12,
+        "walk": 376,
+        "slack": 0,
+        "ms": 0.466
+      },
+      "overlap": {
+        "crew": 11,
+        "ms": 0.014
+      }
+    },
+    {
+      "seed": 727,
+      "greedy": {
+        "crew": 13,
+        "walk": 294,
+        "slack": 4,
+        "ms": 0.262
+      },
+      "overlap": {
+        "crew": 13,
+        "ms": 0.013
+      },
+      "optimal": {
+        "crew": 13,
+        "walk": 233,
+        "slack": 8,
+        "ms": 1.073
+      }
+    },
+    {
+      "seed": 728,
+      "overlap": {
+        "crew": 9,
+        "ms": 0.016
+      },
+      "optimal": {
+        "crew": 12,
+        "walk": 154,
+        "slack": 13,
+        "ms": 2.845
+      },
+      "greedy": {
+        "crew": 12,
+        "walk": 140,
+        "slack": 3,
+        "ms": 0.22
+      }
+    },
+    {
+      "seed": 729,
+      "optimal": {
+        "crew": 14,
+        "walk": 239,
+        "slack": 13,
+        "ms": 0.944
+      },
+      "greedy": {
+        "crew": 14,
+        "walk": 268,
+        "slack": 3,
+        "ms": 0.277
+      },
+      "overlap": {
+        "crew": 12,
+        "ms": 0.019
+      }
+    },
+    {
+      "seed": 730,
+      "greedy": {
+        "crew": 12,
+        "walk": 219,
+        "slack": 11,
+        "ms": 0.284
+      },
+      "overlap": {
+        "crew": 9,
+        "ms": 0.013
+      },
+      "optimal": {
+        "crew": 12,
+        "walk": 120,
+        "slack": 11,
+        "ms": 0.933
+      }
+    },
+    {
+      "seed": 731,
+      "overlap": {
+        "crew": 11,
+        "ms": 0.02
+      },
+      "optimal": {
+        "crew": 17,
+        "walk": 424,
+        "slack": 12,
+        "ms": 2.099
+      },
+      "greedy": {
+        "crew": 17,
+        "walk": 383,
+        "slack": 10,
+        "ms": 0.229
+      }
+    },
+    {
+      "seed": 732,
+      "optimal": {
+        "crew": 15,
+        "walk": 274,
+        "slack": 13,
+        "ms": 1.728
+      },
+      "greedy": {
+        "crew": 15,
+        "walk": 151,
+        "slack": 10,
+        "ms": 3.245
+      },
+      "overlap": {
+        "crew": 13,
+        "ms": 0.02
+      }
+    },
+    {
+      "seed": 733,
+      "greedy": {
+        "crew": 12,
+        "walk": 425,
+        "slack": 7,
+        "ms": 0.468
+      },
+      "overlap": {
+        "crew": 12,
+        "ms": 0.013
+      },
+      "optimal": {
+        "crew": 12,
+        "walk": 255,
+        "slack": 16,
+        "ms": 1.576
+      }
+    },
+    {
+      "seed": 734,
+      "overlap": {
+        "crew": 9,
+        "ms": 0.02
+      },
+      "optimal": {
+        "crew": 12,
+        "walk": 489,
+        "slack": 21,
+        "ms": 3.583
+      },
+      "greedy": {
+        "crew": 12,
+        "walk": 350,
+        "slack": 8,
+        "ms": 0.241
+      }
+    },
+    {
+      "seed": 735,
+      "optimal": {
+        "crew": 17,
+        "walk": 130,
+        "slack": 18,
+        "ms": 1.63
+      },
+      "greedy": {
+        "crew": 17,
+        "walk": 249,
+        "slack": 18,
+        "ms": 1.569
+      },
+      "overlap": {
+        "crew": 13,
+        "ms": 0.031
+      }
+    },
+    {
+      "seed": 736,
+      "greedy": {
+        "crew": 12,
+        "walk": 323,
+        "slack": 12,
+        "ms": 0.37
+      },
+      "overlap": {
+        "crew": 8,
+        "ms": 0.015
+      },
+      "optimal": {
+        "crew": 12,
+        "walk": 324,
+        "slack": 17,
+        "ms": 1.096
+      }
+    },
+    {
+      "seed": 737,
+      "overlap": {
+        "crew": 16,
+        "ms": 0.014
+      },
+      "optimal": {
+        "crew": 22,
+        "walk": 68,
+        "slack": 32,
+        "ms": 1.297
+      },
+      "greedy": {
+        "crew": 22,
+        "walk": 126,
+        "slack": 11,
+        "ms": 0.235
+      }
+    },
+    {
+      "seed": 738,
+      "optimal": {
+        "crew": 17,
+        "walk": 159,
+        "slack": 16,
+        "ms": 1.614
+      },
+      "greedy": {
+        "crew": 17,
+        "walk": 190,
+        "slack": 12,
+        "ms": 0.232
+      },
+      "overlap": {
+        "crew": 15,
+        "ms": 0.017
+      }
+    },
+    {
+      "seed": 739,
+      "greedy": {
+        "crew": 16,
+        "walk": 261,
+        "slack": 13,
+        "ms": 0.297
+      },
+      "overlap": {
+        "crew": 13,
+        "ms": 0.015
+      },
+      "optimal": {
+        "crew": 16,
+        "walk": 180,
+        "slack": 43,
+        "ms": 1.016
+      }
+    },
+    {
+      "seed": 740,
+      "overlap": {
+        "crew": 9,
+        "ms": 0.012
+      },
+      "optimal": {
+        "crew": 13,
+        "walk": 107,
+        "slack": 31,
+        "ms": 0.948
+      },
+      "greedy": {
+        "crew": 13,
+        "walk": 81,
+        "slack": 21,
+        "ms": 0.227
+      }
+    },
+    {
+      "seed": 741,
+      "optimal": {
+        "crew": 15,
+        "walk": 217,
+        "slack": 35,
+        "ms": 0.971
+      },
+      "greedy": {
+        "crew": 15,
+        "walk": 179,
+        "slack": 16,
+        "ms": 0.243
+      },
+      "overlap": {
+        "crew": 12,
+        "ms": 0.014
+      }
+    },
+    {
+      "seed": 742,
+      "greedy": {
+        "crew": 15,
+        "walk": 615,
+        "slack": 16,
+        "ms": 0.407
+      },
+      "overlap": {
+        "crew": 9,
+        "ms": 0.015
+      },
+      "optimal": {
+        "crew": 15,
+        "walk": 339,
+        "slack": 17,
+        "ms": 0.871
+      }
+    },
+    {
+      "seed": 743,
+      "overlap": {
+        "crew": 11,
+        "ms": 0.013
+      },
+      "optimal": {
+        "crew": 16,
+        "walk": 347,
+        "slack": 17,
+        "ms": 1.277
+      },
+      "greedy": {
+        "crew": 17,
+        "walk": 306,
+        "slack": 19,
+        "ms": 0.424
+      }
+    },
+    {
+      "seed": 744,
+      "optimal": {
+        "crew": 11,
+        "walk": 383,
+        "slack": 18,
+        "ms": 1.696
+      },
+      "greedy": {
+        "crew": 11,
+        "walk": 411,
+        "slack": 18,
+        "ms": 0.296
+      },
+      "overlap": {
+        "crew": 7,
+        "ms": 0.017
+      }
+    },
+    {
+      "seed": 745,
+      "greedy": {
+        "crew": 13,
+        "walk": 341,
+        "slack": 23,
+        "ms": 0.24
+      },
+      "overlap": {
+        "crew": 10,
+        "ms": 0.019
+      },
+      "optimal": {
+        "crew": 13,
+        "walk": 313,
+        "slack": 24,
+        "ms": 0.942
+      }
+    },
+    {
+      "seed": 746,
+      "overlap": {
+        "crew": 18,
+        "ms": 0.012
+      },
+      "optimal": {
+        "crew": 20,
+        "walk": 149,
+        "slack": 22,
+        "ms": 0.912
+      },
+      "greedy": {
+        "crew": 20,
+        "walk": 375,
+        "slack": 22,
+        "ms": 0.454
+      }
+    },
+    {
+      "seed": 747,
+      "optimal": {
+        "crew": 15,
+        "walk": 177,
+        "slack": 25,
+        "ms": 0.986
+      },
+      "greedy": {
+        "crew": 15,
+        "walk": 397,
+        "slack": 21,
+        "ms": 0.299
+      },
+      "overlap": {
+        "crew": 11,
+        "ms": 0.016
+      }
+    },
+    {
+      "seed": 748,
+      "greedy": {
+        "crew": 10,
+        "walk": 376,
+        "slack": 5,
+        "ms": 0.221
+      },
+      "overlap": {
+        "crew": 9,
+        "ms": 0.017
+      },
+      "optimal": {
+        "crew": 10,
+        "walk": 281,
+        "slack": 5,
+        "ms": 0.999
+      }
+    },
+    {
+      "seed": 749,
+      "overlap": {
+        "crew": 12,
+        "ms": 0.016
+      },
+      "optimal": {
+        "crew": 14,
+        "walk": 373,
+        "slack": 20,
+        "ms": 1.178
+      },
+      "greedy": {
+        "crew": 14,
+        "walk": 418,
+        "slack": 2,
+        "ms": 0.221
+      }
+    },
+    {
+      "seed": 750,
+      "optimal": {
+        "crew": 14,
+        "walk": 206,
+        "slack": 12,
+        "ms": 0.969
+      },
+      "greedy": {
+        "crew": 14,
+        "walk": 220,
+        "slack": 3,
+        "ms": 0.213
+      },
+      "overlap": {
+        "crew": 12,
+        "ms": 0.037
+      }
+    },
+    {
+      "seed": 751,
+      "greedy": {
+        "crew": 13,
+        "walk": 405,
+        "slack": 3,
+        "ms": 0.233
+      },
+      "overlap": {
+        "crew": 9,
+        "ms": 0.011
+      },
+      "optimal": {
+        "crew": 13,
+        "walk": 261,
+        "slack": 6,
+        "ms": 1.525
+      }
+    },
+    {
+      "seed": 752,
+      "overlap": {
+        "crew": 12,
+        "ms": 0.013
+      },
+      "optimal": {
+        "crew": 13,
+        "walk": 203,
+        "slack": 4,
+        "ms": 1.177
+      },
+      "greedy": {
+        "crew": 13,
+        "walk": 282,
+        "slack": 4,
+        "ms": 0.251
+      }
+    },
+    {
+      "seed": 753,
+      "optimal": {
+        "crew": 11,
+        "walk": 301,
+        "slack": 20,
+        "ms": 1.339
+      },
+      "greedy": {
+        "crew": 11,
+        "walk": 198,
+        "slack": 5,
+        "ms": 0.292
+      },
+      "overlap": {
+        "crew": 10,
+        "ms": 0.013
+      }
+    },
+    {
+      "seed": 754,
+      "greedy": {
+        "crew": 14,
+        "walk": 461,
+        "slack": 6,
+        "ms": 0.23
+      },
+      "overlap": {
+        "crew": 13,
+        "ms": 0.015
+      },
+      "optimal": {
+        "crew": 14,
+        "walk": 386,
+        "slack": 14,
+        "ms": 1.275
+      }
+    },
+    {
+      "seed": 755,
+      "overlap": {
+        "crew": 12,
+        "ms": 0.013
+      },
+      "optimal": {
+        "crew": 13,
+        "walk": 290,
+        "slack": 8,
+        "ms": 1.286
+      },
+      "greedy": {
+        "crew": 13,
+        "walk": 378,
+        "slack": 8,
+        "ms": 0.224
+      }
+    },
+    {
+      "seed": 756,
+      "optimal": {
+        "crew": 16,
+        "walk": 348,
+        "slack": 24,
+        "ms": 1.364
+      },
+      "greedy": {
+        "crew": 16,
+        "walk": 235,
+        "slack": 16,
+        "ms": 0.225
+      },
+      "overlap": {
+        "crew": 11,
+        "ms": 0.014
+      }
+    },
+    {
+      "seed": 757,
+      "greedy": {
+        "crew": 15,
+        "walk": 319,
+        "slack": 10,
+        "ms": 0.237
+      },
+      "overlap": {
+        "crew": 12,
+        "ms": 0.012
+      },
+      "optimal": {
+        "crew": 15,
+        "walk": 287,
+        "slack": 28,
+        "ms": 1.305
+      }
+    },
+    {
+      "seed": 758,
+      "overlap": {
+        "crew": 11,
+        "ms": 0.014
+      },
+      "optimal": {
+        "crew": 12,
+        "walk": 254,
+        "slack": 13,
+        "ms": 1.425
+      },
+      "greedy": {
+        "crew": 12,
+        "walk": 323,
+        "slack": 10,
+        "ms": 0.23
+      }
+    },
+    {
+      "seed": 759,
+      "optimal": {
+        "crew": 17,
+        "walk": 233,
+        "slack": 35,
+        "ms": 1.291
+      },
+      "greedy": {
+        "crew": 17,
+        "walk": 270,
+        "slack": 11,
+        "ms": 0.22
+      },
+      "overlap": {
+        "crew": 10,
+        "ms": 0.015
+      }
+    },
+    {
+      "seed": 760,
+      "greedy": {
+        "crew": 13,
+        "walk": 245,
+        "slack": 13,
+        "ms": 0.222
+      },
+      "overlap": {
+        "crew": 9,
+        "ms": 0.011
+      },
+      "optimal": {
+        "crew": 13,
+        "walk": 315,
+        "slack": 21,
+        "ms": 1.502
+      }
+    },
+    {
+      "seed": 761,
+      "overlap": {
+        "crew": 13,
+        "ms": 0.013
+      },
+      "optimal": {
+        "crew": 19,
+        "walk": 328,
+        "slack": 39,
+        "ms": 0.961
+      },
+      "greedy": {
+        "crew": 19,
+        "walk": 419,
+        "slack": 16,
+        "ms": 0.216
+      }
+    },
+    {
+      "seed": 762,
+      "optimal": {
+        "crew": 15,
+        "walk": 274,
+        "slack": 43,
+        "ms": 1.222
+      },
+      "greedy": {
+        "crew": 15,
+        "walk": 418,
+        "slack": 15,
+        "ms": 0.217
+      },
+      "overlap": {
+        "crew": 10,
+        "ms": 0.098
+      }
+    },
+    {
+      "seed": 763,
+      "greedy": {
+        "crew": 15,
+        "walk": 244,
+        "slack": 17,
+        "ms": 0.321
+      },
+      "overlap": {
+        "crew": 13,
+        "ms": 0.011
+      },
+      "optimal": {
+        "crew": 15,
+        "walk": 297,
+        "slack": 20,
+        "ms": 4.919
+      }
+    },
+    {
+      "seed": 764,
+      "overlap": {
+        "crew": 10,
+        "ms": 0.029
+      },
+      "optimal": {
+        "crew": 13,
+        "walk": 241,
+        "slack": 20,
+        "ms": 2.565
+      },
+      "greedy": {
+        "crew": 13,
+        "walk": 359,
+        "slack": 16,
+        "ms": 0.463
+      }
+    },
+    {
+      "seed": 765,
+      "optimal": {
+        "crew": 15,
+        "walk": 221,
+        "slack": 21,
+        "ms": 2.174
+      },
+      "greedy": {
+        "crew": 15,
+        "walk": 243,
+        "slack": 19,
+        "ms": 0.414
+      },
+      "overlap": {
+        "crew": 12,
+        "ms": 0.026
+      }
+    },
+    {
+      "seed": 766,
+      "greedy": {
+        "crew": 15,
+        "walk": 215,
+        "slack": 18,
+        "ms": 0.532
+      },
+      "overlap": {
+        "crew": 12,
+        "ms": 0.025
+      },
+      "optimal": {
+        "crew": 15,
+        "walk": 149,
+        "slack": 18,
+        "ms": 2.469
+      }
+    },
+    {
+      "seed": 767,
+      "overlap": {
+        "crew": 9,
+        "ms": 0.018
+      },
+      "optimal": {
+        "crew": 16,
+        "walk": 203,
+        "slack": 33,
+        "ms": 1.302
+      },
+      "greedy": {
+        "crew": 16,
+        "walk": 189,
+        "slack": 23,
+        "ms": 0.258
+      }
+    },
+    {
+      "seed": 768,
+      "optimal": {
+        "crew": 19,
+        "walk": 196,
+        "slack": 26,
+        "ms": 1.616
+      },
+      "greedy": {
+        "crew": 19,
+        "walk": 215,
+        "slack": 22,
+        "ms": 0.344
+      },
+      "overlap": {
+        "crew": 15,
+        "ms": 0.017
+      }
+    },
+    {
+      "seed": 769,
+      "greedy": {
+        "crew": 19,
+        "walk": 288,
+        "slack": 28,
+        "ms": 0.23
+      },
+      "overlap": {
+        "crew": 12,
+        "ms": 0.013
+      },
+      "optimal": {
+        "crew": 19,
+        "walk": 316,
+        "slack": 45,
+        "ms": 1.365
+      }
+    },
+    {
+      "seed": 770,
+      "overlap": {
+        "crew": 12,
+        "ms": 0.014
+      },
+      "optimal": {
+        "crew": 12,
+        "walk": 271,
+        "slack": 2,
+        "ms": 1.1
+      },
+      "greedy": {
+        "crew": 12,
+        "walk": 327,
+        "slack": 1,
+        "ms": 0.222
+      }
+    },
+    {
+      "seed": 771,
+      "optimal": {
+        "crew": 13,
+        "walk": 291,
+        "slack": 15,
+        "ms": 1.636
+      },
+      "greedy": {
+        "crew": 13,
+        "walk": 176,
+        "slack": 1,
+        "ms": 0.255
+      },
+      "overlap": {
+        "crew": 13,
+        "ms": 0.013
+      }
+    },
+    {
+      "seed": 772,
+      "greedy": {
+        "crew": 15,
+        "walk": 361,
+        "slack": 5,
+        "ms": 0.219
+      },
+      "overlap": {
+        "crew": 9,
+        "ms": 0.011
+      },
+      "optimal": {
+        "crew": 15,
+        "walk": 279,
+        "slack": 9,
+        "ms": 1.138
+      }
+    },
+    {
+      "seed": 773,
+      "overlap": {
+        "crew": 15,
+        "ms": 0.015
+      },
+      "optimal": {
+        "crew": 18,
+        "walk": 97,
+        "slack": 5,
+        "ms": 0.864
+      },
+      "greedy": {
+        "crew": 18,
+        "walk": 359,
+        "slack": 4,
+        "ms": 0.221
+      }
+    },
+    {
+      "seed": 774,
+      "optimal": {
+        "crew": 13,
+        "walk": 352,
+        "slack": 10,
+        "ms": 1.241
+      },
+      "greedy": {
+        "crew": 13,
+        "walk": 418,
+        "slack": 4,
+        "ms": 0.223
+      },
+      "overlap": {
+        "crew": 10,
+        "ms": 0.014
+      }
+    },
+    {
+      "seed": 775,
+      "greedy": {
+        "crew": 16,
+        "walk": 290,
+        "slack": 11,
+        "ms": 0.309
+      },
+      "overlap": {
+        "crew": 12,
+        "ms": 0.012
+      },
+      "optimal": {
+        "crew": 16,
+        "walk": 237,
+        "slack": 16,
+        "ms": 0.851
+      }
+    },
+    {
+      "seed": 776,
+      "overlap": {
+        "crew": 10,
+        "ms": 0.018
+      },
+      "optimal": {
+        "crew": 11,
+        "walk": 301,
+        "slack": 15,
+        "ms": 0.968
+      },
+      "greedy": {
+        "crew": 11,
+        "walk": 350,
+        "slack": 6,
+        "ms": 0.219
+      }
+    },
+    {
+      "seed": 777,
+      "optimal": {
+        "crew": 16,
+        "walk": 235,
+        "slack": 16,
+        "ms": 0.94
+      },
+      "greedy": {
+        "crew": 16,
+        "walk": 301,
+        "slack": 11,
+        "ms": 0.231
+      },
+      "overlap": {
+        "crew": 13,
+        "ms": 0.014
+      }
+    },
+    {
+      "seed": 778,
+      "greedy": {
+        "crew": 13,
+        "walk": 475,
+        "slack": 8,
+        "ms": 0.216
+      },
+      "overlap": {
+        "crew": 10,
+        "ms": 0.012
+      },
+      "optimal": {
+        "crew": 13,
+        "walk": 421,
+        "slack": 9,
+        "ms": 1.119
+      }
+    },
+    {
+      "seed": 779,
+      "overlap": {
+        "crew": 12,
+        "ms": 0.019
+      },
+      "optimal": {
+        "crew": 16,
+        "walk": 189,
+        "slack": 20,
+        "ms": 1.21
+      },
+      "greedy": {
+        "crew": 16,
+        "walk": 337,
+        "slack": 9,
+        "ms": 0.22
+      }
+    },
+    {
+      "seed": 780,
+      "optimal": {
+        "crew": 15,
+        "walk": 201,
+        "slack": 11,
+        "ms": 0.965
+      },
+      "greedy": {
+        "crew": 15,
+        "walk": 255,
+        "slack": 11,
+        "ms": 0.418
+      },
+      "overlap": {
+        "crew": 12,
+        "ms": 0.014
+      }
+    },
+    {
+      "seed": 781,
+      "greedy": {
+        "crew": 12,
+        "walk": 531,
+        "slack": 11,
+        "ms": 0.258
+      },
+      "overlap": {
+        "crew": 9,
+        "ms": 0.013
+      },
+      "optimal": {
+        "crew": 12,
+        "walk": 281,
+        "slack": 13,
+        "ms": 0.888
+      }
+    },
+    {
+      "seed": 782,
+      "overlap": {
+        "crew": 14,
+        "ms": 0.015
+      },
+      "optimal": {
+        "crew": 19,
+        "walk": 92,
+        "slack": 29,
+        "ms": 1.762
+      },
+      "greedy": {
+        "crew": 19,
+        "walk": 100,
+        "slack": 12,
+        "ms": 0.355
+      }
+    },
+    {
+      "seed": 783,
+      "optimal": {
+        "crew": 15,
+        "walk": 242,
+        "slack": 15,
+        "ms": 1.23
+      },
+      "greedy": {
+        "crew": 15,
+        "walk": 376,
+        "slack": 15,
+        "ms": 0.42
+      },
+      "overlap": {
+        "crew": 12,
+        "ms": 0.017
+      }
+    },
+    {
+      "seed": 784,
+      "greedy": {
+        "crew": 20,
+        "walk": 315,
+        "slack": 14,
+        "ms": 0.233
+      },
+      "overlap": {
+        "crew": 12,
+        "ms": 0.015
+      },
+      "optimal": {
+        "crew": 20,
+        "walk": 493,
+        "slack": 31,
+        "ms": 1.357
+      }
+    },
+    {
+      "seed": 785,
+      "overlap": {
+        "crew": 12,
+        "ms": 0.016
+      },
+      "optimal": {
+        "crew": 16,
+        "walk": 246,
+        "slack": 19,
+        "ms": 1.475
+      },
+      "greedy": {
+        "crew": 16,
+        "walk": 263,
+        "slack": 17,
+        "ms": 0.217
+      }
+    },
+    {
+      "seed": 786,
+      "optimal": {
+        "crew": 14,
+        "walk": 352,
+        "slack": 34,
+        "ms": 1.131
+      },
+      "greedy": {
+        "crew": 14,
+        "walk": 416,
+        "slack": 20,
+        "ms": 0.366
+      },
+      "overlap": {
+        "crew": 10,
+        "ms": 0.021
+      }
+    },
+    {
+      "seed": 787,
+      "greedy": {
+        "crew": 12,
+        "walk": 148,
+        "slack": 17,
+        "ms": 0.229
+      },
+      "overlap": {
+        "crew": 10,
+        "ms": 0.013
+      },
+      "optimal": {
+        "crew": 12,
+        "walk": 199,
+        "slack": 36,
+        "ms": 0.98
+      }
+    },
+    {
+      "seed": 788,
+      "overlap": {
+        "crew": 13,
+        "ms": 0.014
+      },
+      "optimal": {
+        "crew": 16,
+        "walk": 154,
+        "slack": 28,
+        "ms": 1.369
+      },
+      "greedy": {
+        "crew": 16,
+        "walk": 141,
+        "slack": 20,
+        "ms": 0.275
+      }
+    },
+    {
+      "seed": 789,
+      "optimal": {
+        "crew": 13,
+        "walk": 420,
+        "slack": 35,
+        "ms": 1.393
+      },
+      "greedy": {
+        "crew": 13,
+        "walk": 409,
+        "slack": 21,
+        "ms": 0.229
+      },
+      "overlap": {
+        "crew": 9,
+        "ms": 0.013
+      }
+    },
+    {
+      "seed": 790,
+      "greedy": {
+        "crew": 16,
+        "walk": 203,
+        "slack": 20,
+        "ms": 0.526
+      },
+      "overlap": {
+        "crew": 10,
+        "ms": 0.013
+      },
+      "optimal": {
+        "crew": 16,
+        "walk": 212,
+        "slack": 23,
+        "ms": 1.092
+      }
+    },
+    {
+      "seed": 791,
+      "overlap": {
+        "crew": 7,
+        "ms": 0.015
+      },
+      "optimal": {
+        "crew": 13,
+        "walk": 234,
+        "slack": 43,
+        "ms": 0.989
+      },
+      "greedy": {
+        "crew": 13,
+        "walk": 242,
+        "slack": 22,
+        "ms": 0.291
+      }
+    },
+    {
+      "seed": 792,
+      "optimal": {
+        "crew": 12,
+        "walk": 210,
+        "slack": 2,
+        "ms": 1.006
+      },
+      "greedy": {
+        "crew": 12,
+        "walk": 315,
+        "slack": 2,
+        "ms": 0.224
+      },
+      "overlap": {
+        "crew": 12,
+        "ms": 0.013
+      }
+    },
+    {
+      "seed": 793,
+      "greedy": {
+        "crew": 13,
+        "walk": 527,
+        "slack": 1,
+        "ms": 0.263
+      },
+      "overlap": {
+        "crew": 10,
+        "ms": 0.02
+      },
+      "optimal": {
+        "crew": 13,
+        "walk": 648,
+        "slack": 15,
+        "ms": 1.096
+      }
+    },
+    {
+      "seed": 794,
+      "overlap": {
+        "crew": 10,
+        "ms": 0.073
+      },
+      "optimal": {
+        "crew": 12,
+        "walk": 177,
+        "slack": 2,
+        "ms": 0.878
+      },
+      "greedy": {
+        "crew": 13,
+        "walk": 233,
+        "slack": 2,
+        "ms": 0.271
+      }
+    },
+    {
+      "seed": 795,
+      "optimal": {
+        "crew": 13,
+        "walk": 110,
+        "slack": 25,
+        "ms": 0.917
+      },
+      "greedy": {
+        "crew": 13,
+        "walk": 205,
+        "slack": 7,
+        "ms": 0.232
+      },
+      "overlap": {
+        "crew": 13,
+        "ms": 0.013
+      }
+    },
+    {
+      "seed": 796,
+      "greedy": {
+        "crew": 12,
+        "walk": 489,
+        "slack": 4,
+        "ms": 0.218
+      },
+      "overlap": {
+        "crew": 8,
+        "ms": 0.019
+      },
+      "optimal": {
+        "crew": 12,
+        "walk": 306,
+        "slack": 14,
+        "ms": 1.598
+      }
+    },
+    {
+      "seed": 797,
+      "overlap": {
+        "crew": 14,
+        "ms": 0.015
+      },
+      "optimal": {
+        "crew": 17,
+        "walk": 169,
+        "slack": 14,
+        "ms": 1.357
+      },
+      "greedy": {
+        "crew": 17,
+        "walk": 105,
+        "slack": 5,
+        "ms": 0.238
+      }
+    },
+    {
+      "seed": 798,
+      "optimal": {
+        "crew": 11,
+        "walk": 244,
+        "slack": 6,
+        "ms": 1.302
+      },
+      "greedy": {
+        "crew": 11,
+        "walk": 281,
+        "slack": 6,
+        "ms": 0.273
+      },
+      "overlap": {
+        "crew": 10,
+        "ms": 0.016
+      }
+    },
+    {
+      "seed": 799,
+      "greedy": {
+        "crew": 16,
+        "walk": 191,
+        "slack": 7,
+        "ms": 0.227
+      },
+      "overlap": {
+        "crew": 14,
+        "ms": 0.019
+      },
+      "optimal": {
+        "crew": 16,
+        "walk": 140,
+        "slack": 7,
+        "ms": 1.333
+      }
+    },
+    {
+      "seed": 800,
+      "overlap": {
+        "crew": 13,
+        "ms": 0.018
+      },
+      "optimal": {
+        "crew": 16,
+        "walk": 114,
+        "slack": 22,
+        "ms": 0.907
+      },
+      "greedy": {
+        "crew": 16,
+        "walk": 209,
+        "slack": 8,
+        "ms": 0.287
+      }
+    },
+    {
+      "seed": 801,
+      "optimal": {
+        "crew": 12,
+        "walk": 422,
+        "slack": 21,
+        "ms": 1.196
+      },
+      "greedy": {
+        "crew": 12,
+        "walk": 545,
+        "slack": 10,
+        "ms": 0.307
+      },
+      "overlap": {
+        "crew": 8,
+        "ms": 0.015
+      }
+    },
+    {
+      "seed": 802,
+      "greedy": {
+        "crew": 11,
+        "walk": 352,
+        "slack": 10,
+        "ms": 0.218
+      },
+      "overlap": {
+        "crew": 9,
+        "ms": 0.011
+      },
+      "optimal": {
+        "crew": 11,
+        "walk": 375,
+        "slack": 17,
+        "ms": 0.972
+      }
+    },
+    {
+      "seed": 803,
+      "overlap": {
+        "crew": 10,
+        "ms": 0.019
+      },
+      "optimal": {
+        "crew": 14,
+        "walk": 227,
+        "slack": 15,
+        "ms": 1.101
+      },
+      "greedy": {
+        "crew": 15,
+        "walk": 257,
+        "slack": 11,
+        "ms": 0.221
+      }
+    },
+    {
+      "seed": 804,
+      "optimal": {
+        "crew": 15,
+        "walk": 524,
+        "slack": 25,
+        "ms": 0.998
+      },
+      "greedy": {
+        "crew": 15,
+        "walk": 559,
+        "slack": 12,
+        "ms": 0.267
+      },
+      "overlap": {
+        "crew": 11,
+        "ms": 0.013
+      }
+    },
+    {
+      "seed": 805,
+      "greedy": {
+        "crew": 12,
+        "walk": 345,
+        "slack": 13,
+        "ms": 0.251
+      },
+      "overlap": {
+        "crew": 9,
+        "ms": 0.016
+      },
+      "optimal": {
+        "crew": 12,
+        "walk": 325,
+        "slack": 22,
+        "ms": 0.999
+      }
+    },
+    {
+      "seed": 806,
+      "overlap": {
+        "crew": 9,
+        "ms": 0.02
+      },
+      "optimal": {
+        "crew": 11,
+        "walk": 250,
+        "slack": 16,
+        "ms": 1.087
+      },
+      "greedy": {
+        "crew": 11,
+        "walk": 279,
+        "slack": 16,
+        "ms": 0.234
+      }
+    },
+    {
+      "seed": 807,
+      "optimal": {
+        "crew": 15,
+        "walk": 154,
+        "slack": 17,
+        "ms": 0.793
+      },
+      "greedy": {
+        "crew": 15,
+        "walk": 222,
+        "slack": 17,
+        "ms": 0.219
+      },
+      "overlap": {
+        "crew": 10,
+        "ms": 0.018
+      }
+    },
+    {
+      "seed": 808,
+      "greedy": {
+        "crew": 14,
+        "walk": 436,
+        "slack": 18,
+        "ms": 0.22
+      },
+      "overlap": {
+        "crew": 10,
+        "ms": 0.013
+      },
+      "optimal": {
+        "crew": 14,
+        "walk": 421,
+        "slack": 55,
+        "ms": 1.096
+      }
+    },
+    {
+      "seed": 809,
+      "overlap": {
+        "crew": 11,
+        "ms": 0.016
+      },
+      "optimal": {
+        "crew": 15,
+        "walk": 528,
+        "slack": 29,
+        "ms": 1.725
+      },
+      "greedy": {
+        "crew": 15,
+        "walk": 521,
+        "slack": 20,
+        "ms": 0.324
+      }
+    },
+    {
+      "seed": 810,
+      "optimal": {
+        "crew": 14,
+        "walk": 236,
+        "slack": 30,
+        "ms": 1.078
+      },
+      "greedy": {
+        "crew": 16,
+        "walk": 186,
+        "slack": 20,
+        "ms": 0.261
+      },
+      "overlap": {
+        "crew": 10,
+        "ms": 0.012
+      }
+    },
+    {
+      "seed": 811,
+      "greedy": {
+        "crew": 16,
+        "walk": 146,
+        "slack": 23,
+        "ms": 0.446
+      },
+      "overlap": {
+        "crew": 11,
+        "ms": 0.022
+      },
+      "optimal": {
+        "crew": 16,
+        "walk": 144,
+        "slack": 27,
+        "ms": 1.422
+      }
+    },
+    {
+      "seed": 812,
+      "overlap": {
+        "crew": 13,
+        "ms": 0.013
+      },
+      "optimal": {
+        "crew": 15,
+        "walk": 264,
+        "slack": 23,
+        "ms": 1.048
+      },
+      "greedy": {
+        "crew": 15,
+        "walk": 296,
+        "slack": 20,
+        "ms": 0.433
+      }
+    },
+    {
+      "seed": 813,
+      "optimal": {
+        "crew": 18,
+        "walk": 115,
+        "slack": 21,
+        "ms": 0.98
+      },
+      "greedy": {
+        "crew": 18,
+        "walk": 305,
+        "slack": 21,
+        "ms": 0.214
+      },
+      "overlap": {
+        "crew": 14,
+        "ms": 0.015
+      }
+    },
+    {
+      "seed": 814,
+      "greedy": {
+        "crew": 11,
+        "walk": 443,
+        "slack": 2,
+        "ms": 0.224
+      },
+      "overlap": {
+        "crew": 11,
+        "ms": 0.026
+      },
+      "optimal": {
+        "crew": 11,
+        "walk": 399,
+        "slack": 2,
+        "ms": 1.071
+      }
+    },
+    {
+      "seed": 815,
+      "overlap": {
+        "crew": 11,
+        "ms": 0.055
+      },
+      "optimal": {
+        "crew": 14,
+        "walk": 165,
+        "slack": 15,
+        "ms": 1.326
+      },
+      "greedy": {
+        "crew": 14,
+        "walk": 87,
+        "slack": 3,
+        "ms": 0.226
+      }
+    },
+    {
+      "seed": 816,
+      "optimal": {
+        "crew": 12,
+        "walk": 239,
+        "slack": 2,
+        "ms": 1.353
+      },
+      "greedy": {
+        "crew": 12,
+        "walk": 266,
+        "slack": 2,
+        "ms": 0.221
+      },
+      "overlap": {
+        "crew": 8,
+        "ms": 0.019
+      }
+    },
+    {
+      "seed": 817,
+      "greedy": {
+        "crew": 16,
+        "walk": 225,
+        "slack": 5,
+        "ms": 0.246
+      },
+      "overlap": {
+        "crew": 12,
+        "ms": 0.014
+      },
+      "optimal": {
+        "crew": 16,
+        "walk": 183,
+        "slack": 5,
+        "ms": 1.369
+      }
+    },
+    {
+      "seed": 818,
+      "overlap": {
+        "crew": 10,
+        "ms": 0.034
+      },
+      "optimal": {
+        "crew": 14,
+        "walk": 451,
+        "slack": 39,
+        "ms": 1.092
+      },
+      "greedy": {
+        "crew": 14,
+        "walk": 237,
+        "slack": 5,
+        "ms": 0.223
+      }
+    },
+    {
+      "seed": 819,
+      "optimal": {
+        "crew": 14,
+        "walk": 205,
+        "slack": 5,
+        "ms": 1.366
+      },
+      "greedy": {
+        "crew": 14,
+        "walk": 268,
+        "slack": 5,
+        "ms": 0.232
+      },
+      "overlap": {
+        "crew": 11,
+        "ms": 0.015
+      }
+    },
+    {
+      "seed": 820,
+      "greedy": {
+        "crew": 21,
+        "walk": 81,
+        "slack": 6,
+        "ms": 0.215
+      },
+      "overlap": {
+        "crew": 17,
+        "ms": 0.01
+      },
+      "optimal": {
+        "crew": 21,
+        "walk": 24,
+        "slack": 10,
+        "ms": 0.751
+      }
+    },
+    {
+      "seed": 821,
+      "overlap": {
+        "crew": 11,
+        "ms": 0.018
+      },
+      "optimal": {
+        "crew": 15,
+        "walk": 207,
+        "slack": 7,
+        "ms": 1.063
+      },
+      "greedy": {
+        "crew": 16,
+        "walk": 188,
+        "slack": 7,
+        "ms": 0.223
+      }
+    },
+    {
+      "seed": 822,
+      "optimal": {
+        "crew": 13,
+        "walk": 278,
+        "slack": 23,
+        "ms": 1.273
+      },
+      "greedy": {
+        "crew": 13,
+        "walk": 233,
+        "slack": 8,
+        "ms": 0.248
+      },
+      "overlap": {
+        "crew": 9,
+        "ms": 0.013
+      }
+    },
+    {
+      "seed": 823,
+      "greedy": {
+        "crew": 13,
+        "walk": 248,
+        "slack": 9,
+        "ms": 0.22
+      },
+      "overlap": {
+        "crew": 10,
+        "ms": 0.012
+      },
+      "optimal": {
+        "crew": 13,
+        "walk": 271,
+        "slack": 24,
+        "ms": 1.438
+      }
+    },
+    {
+      "seed": 824,
+      "overlap": {
+        "crew": 13,
+        "ms": 0.013
+      },
+      "optimal": {
+        "crew": 18,
+        "walk": 173,
+        "slack": 33,
+        "ms": 1.324
+      },
+      "greedy": {
+        "crew": 18,
+        "walk": 179,
+        "slack": 12,
+        "ms": 0.239
+      }
+    },
+    {
+      "seed": 825,
+      "optimal": {
+        "crew": 15,
+        "walk": 102,
+        "slack": 25,
+        "ms": 1.233
+      },
+      "greedy": {
+        "crew": 15,
+        "walk": 20,
+        "slack": 14,
+        "ms": 0.485
+      },
+      "overlap": {
+        "crew": 13,
+        "ms": 0.015
+      }
+    },
+    {
+      "seed": 826,
+      "greedy": {
+        "crew": 16,
+        "walk": 401,
+        "slack": 12,
+        "ms": 0.221
+      },
+      "overlap": {
+        "crew": 12,
+        "ms": 0.022
+      },
+      "optimal": {
+        "crew": 16,
+        "walk": 375,
+        "slack": 12,
+        "ms": 1.026
+      }
+    },
+    {
+      "seed": 827,
+      "overlap": {
+        "crew": 15,
+        "ms": 0.013
+      },
+      "optimal": {
+        "crew": 17,
+        "walk": 91,
+        "slack": 16,
+        "ms": 1.293
+      },
+      "greedy": {
+        "crew": 17,
+        "walk": 157,
+        "slack": 15,
+        "ms": 0.272
+      }
+    },
+    {
+      "seed": 828,
+      "optimal": {
+        "crew": 16,
+        "walk": 253,
+        "slack": 30,
+        "ms": 0.975
+      },
+      "greedy": {
+        "crew": 16,
+        "walk": 421,
+        "slack": 15,
+        "ms": 0.228
+      },
+      "overlap": {
+        "crew": 11,
+        "ms": 0.014
+      }
+    },
+    {
+      "seed": 829,
+      "greedy": {
+        "crew": 19,
+        "walk": 264,
+        "slack": 15,
+        "ms": 0.464
+      },
+      "overlap": {
+        "crew": 14,
+        "ms": 0.014
+      },
+      "optimal": {
+        "crew": 19,
+        "walk": 236,
+        "slack": 23,
+        "ms": 1.624
+      }
+    },
+    {
+      "seed": 830,
+      "overlap": {
+        "crew": 12,
+        "ms": 0.015
+      },
+      "optimal": {
+        "crew": 15,
+        "walk": 190,
+        "slack": 41,
+        "ms": 0.903
+      },
+      "greedy": {
+        "crew": 15,
+        "walk": 184,
+        "slack": 21,
+        "ms": 0.478
+      }
+    },
+    {
+      "seed": 831,
+      "optimal": {
+        "crew": 17,
+        "walk": 368,
+        "slack": 36,
+        "ms": 1.488
+      },
+      "greedy": {
+        "crew": 17,
+        "walk": 151,
+        "slack": 17,
+        "ms": 0.231
+      },
+      "overlap": {
+        "crew": 13,
+        "ms": 0.013
+      }
+    },
+    {
+      "seed": 832,
+      "greedy": {
+        "crew": 14,
+        "walk": 351,
+        "slack": 19,
+        "ms": 0.232
+      },
+      "overlap": {
+        "crew": 9,
+        "ms": 0.029
+      },
+      "optimal": {
+        "crew": 14,
+        "walk": 227,
+        "slack": 33,
+        "ms": 1.854
+      }
+    },
+    {
+      "seed": 833,
+      "overlap": {
+        "crew": 11,
+        "ms": 0.028
+      },
+      "optimal": {
+        "crew": 16,
+        "walk": 282,
+        "slack": 29,
+        "ms": 1.579
+      },
+      "greedy": {
+        "crew": 16,
+        "walk": 430,
+        "slack": 23,
+        "ms": 0.383
+      }
+    },
+    {
+      "seed": 834,
+      "optimal": {
+        "crew": 17,
+        "walk": 400,
+        "slack": 37,
+        "ms": 2.054
+      },
+      "greedy": {
+        "crew": 17,
+        "walk": 455,
+        "slack": 20,
+        "ms": 0.38
+      },
+      "overlap": {
+        "crew": 10,
+        "ms": 0.027
+      }
+    },
+    {
+      "seed": 835,
+      "greedy": {
+        "crew": 14,
+        "walk": 406,
+        "slack": 22,
+        "ms": 0.356
+      },
+      "overlap": {
+        "crew": 10,
+        "ms": 0.02
+      },
+      "optimal": {
+        "crew": 14,
+        "walk": 342,
+        "slack": 27,
+        "ms": 1.999
+      }
+    },
+    {
+      "seed": 836,
+      "overlap": {
+        "crew": 8,
+        "ms": 0.026
+      },
+      "optimal": {
+        "crew": 10,
+        "walk": 166,
+        "slack": 18,
+        "ms": 1.516
+      },
+      "greedy": {
+        "crew": 10,
+        "walk": 184,
+        "slack": 1,
+        "ms": 0.367
+      }
+    },
+    {
+      "seed": 837,
+      "optimal": {
+        "crew": 12,
+        "walk": 439,
+        "slack": 4,
+        "ms": 1.488
+      },
+      "greedy": {
+        "crew": 12,
+        "walk": 490,
+        "slack": 1,
+        "ms": 0.245
+      },
+      "overlap": {
+        "crew": 11,
+        "ms": 0.016
+      }
+    },
+    {
+      "seed": 838,
+      "greedy": {
+        "crew": 14,
+        "walk": 198,
+        "slack": 4,
+        "ms": 0.227
+      },
+      "overlap": {
+        "crew": 14,
+        "ms": 0.015
+      },
+      "optimal": {
+        "crew": 14,
+        "walk": 175,
+        "slack": 4,
+        "ms": 1.569
+      }
+    },
+    {
+      "seed": 839,
+      "overlap": {
+        "crew": 12,
+        "ms": 0.016
+      },
+      "optimal": {
+        "crew": 17,
+        "walk": 359,
+        "slack": 10,
+        "ms": 1.377
+      },
+      "greedy": {
+        "crew": 17,
+        "walk": 567,
+        "slack": 3,
+        "ms": 0.225
+      }
+    },
+    {
+      "seed": 840,
+      "optimal": {
+        "crew": 12,
+        "walk": 691,
+        "slack": 22,
+        "ms": 0.959
+      },
+      "greedy": {
+        "crew": 12,
+        "walk": 742,
+        "slack": 4,
+        "ms": 0.229
+      },
+      "overlap": {
+        "crew": 11,
+        "ms": 0.02
+      }
+    },
+    {
+      "seed": 841,
+      "greedy": {
+        "crew": 15,
+        "walk": 283,
+        "slack": 6,
+        "ms": 0.316
+      },
+      "overlap": {
+        "crew": 11,
+        "ms": 0.014
+      },
+      "optimal": {
+        "crew": 15,
+        "walk": 212,
+        "slack": 7,
+        "ms": 0.973
+      }
+    },
+    {
+      "seed": 842,
+      "overlap": {
+        "crew": 15,
+        "ms": 0.013
+      },
+      "optimal": {
+        "crew": 16,
+        "walk": 203,
+        "slack": 8,
+        "ms": 1.309
+      },
+      "greedy": {
+        "crew": 17,
+        "walk": 361,
+        "slack": 8,
+        "ms": 0.334
+      }
+    },
+    {
+      "seed": 843,
+      "optimal": {
+        "crew": 16,
+        "walk": 204,
+        "slack": 25,
+        "ms": 2.683
+      },
+      "greedy": {
+        "crew": 16,
+        "walk": 187,
+        "slack": 15,
+        "ms": 0.456
+      },
+      "overlap": {
+        "crew": 14,
+        "ms": 0.03
+      }
+    },
+    {
+      "seed": 844,
+      "greedy": {
+        "crew": 16,
+        "walk": 254,
+        "slack": 8,
+        "ms": 0.383
+      },
+      "overlap": {
+        "crew": 13,
+        "ms": 0.027
+      },
+      "optimal": {
+        "crew": 16,
+        "walk": 269,
+        "slack": 10,
+        "ms": 2.521
+      }
+    },
+    {
+      "seed": 845,
+      "overlap": {
+        "crew": 11,
+        "ms": 0.026
+      },
+      "optimal": {
+        "crew": 14,
+        "walk": 288,
+        "slack": 9,
+        "ms": 1.635
+      },
+      "greedy": {
+        "crew": 14,
+        "walk": 320,
+        "slack": 9,
+        "ms": 0.366
+      }
+    },
+    {
+      "seed": 846,
+      "optimal": {
+        "crew": 12,
+        "walk": 212,
+        "slack": 29,
+        "ms": 1.873
+      },
+      "greedy": {
+        "crew": 12,
+        "walk": 164,
+        "slack": 10,
+        "ms": 0.387
+      },
+      "overlap": {
+        "crew": 10,
+        "ms": 0.025
+      }
+    },
+    {
+      "seed": 847,
+      "greedy": {
+        "crew": 13,
+        "walk": 462,
+        "slack": 12,
+        "ms": 0.359
+      },
+      "overlap": {
+        "crew": 10,
+        "ms": 0.026
+      },
+      "optimal": {
+        "crew": 13,
+        "walk": 303,
+        "slack": 22,
+        "ms": 2.3
+      }
+    },
+    {
+      "seed": 848,
+      "overlap": {
+        "crew": 11,
+        "ms": 0.026
+      },
+      "optimal": {
+        "crew": 14,
+        "walk": 354,
+        "slack": 13,
+        "ms": 2.207
+      },
+      "greedy": {
+        "crew": 14,
+        "walk": 358,
+        "slack": 13,
+        "ms": 0.216
+      }
+    },
+    {
+      "seed": 849,
+      "optimal": {
+        "crew": 19,
+        "walk": 196,
+        "slack": 20,
+        "ms": 1.308
+      },
+      "greedy": {
+        "crew": 19,
+        "walk": 252,
+        "slack": 13,
+        "ms": 0.279
+      },
+      "overlap": {
+        "crew": 16,
+        "ms": 0.025
+      }
+    }
+  ]
+}

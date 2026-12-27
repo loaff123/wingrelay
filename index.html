@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>WingRelay · Wardrobe tracks</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="wrap flex">
+        <div class="brand">
+          <svg viewBox="0 0 40 36" aria-hidden="true">
+            <path
+              fill="#b02c41"
+              d="M1 1H39V5Q20 14 1 5ZM1 8Q8 11 16 12Q13 22 6 24L12 35H1ZM39 8Q32 11 24 12Q27 22 34 24L28 35H39Z"
+            />
+            <path
+              fill="#da9c45"
+              d="M1 23L9 21V24L1 26ZM39 23L31 21V24L39 26Z"
+            /></svg
+          >WingRelay
+        </div>
+        <nav>
+          <button id="guide" data-zh="使用指南">Guide</button
+          ><button id="lang">简体中文</button>
+        </nav>
+      </div>
+    </header>
+    <main class="wrap">
+      <div class="intro flex">
+        <div>
+          <div id="origin" class="kicker"></div>
+          <h1 data-zh="后台换装排班">Wardrobe tracks</h1>
+        </div>
+        <div class="actions">
+          <button id="edit" data-zh="编辑剧目">Edit plot</button
+          ><button class="primary" id="export" data-zh="↓ 排班表 CSV">
+            ↓ Tracks CSV
+          </button>
+        </div>
+      </div>
+      <section id="board">
+        <div class="flex top">
+          <h2 data-zh="换装时间轴">Change plot</h2>
+          <div class="switch">
+            <button id="plan" data-zh="优化排班">Optimised</button
+            ><button id="greedy" data-zh="就近安排">Nearest free</button>
+          </div>
+        </div>
+        <div id="metrics"></div>
+        <div id="canvas" tabindex="0" role="region"></div>
+        <div id="legend"></div>
+        <div id="detail" aria-live="polite"></div>
+        <div class="flex">
+          <div class="actions">
+            <button id="prev">←</button><button id="next">→</button
+            ><button id="tight" data-zh="最紧转场">Tightest transfer</button>
+          </div>
+          <span id="hint" data-zh="点选任务查看转场路线"
+            >Select a cue to inspect the handoff</span
+          >
+        </div>
+      </section>
+      <div class="duo">
+        <section>
+          <h2 data-zh="转场余量">Transfer margin</h2>
+          <form id="adjust">
+            <label for="buffer" data-zh="步行后至少预留的秒数"
+              >Seconds to spare after walking</label
+            >
+            <div class="actions">
+              <input
+                id="buffer"
+                required
+                type="number"
+                min="0"
+                max="3600"
+                step="1"
+              /><button data-zh="应用">Apply</button>
+            </div>
+          </form>
+          <p id="pending" role="status" hidden></p>
+          <p id="comparison"></p>
+          <button id="try"></button>
+        </section>
+        <section>
+          <div class="flex">
+            <h2 data-zh="人数下界证明">Why this many?</h2>
+            <span class="tag" id="proofCount"></span>
+          </div>
+          <p id="explain"></p>
+          <div id="block"></div>
+          <p id="reason"></p>
+        </section>
+      </div>
+      <section id="sheet">
+        <div class="flex">
+          <h2 data-zh="助理任务单">Dresser sheets</h2>
+          <div class="actions">
+            <label for="choose" data-zh="助理">Track</label
+            ><select id="choose"></select
+            ><button id="print" data-zh="打印">Print</button>
+          </div>
+        </div>
+        <p id="sheetTitle"></p>
+        <details id="manual">
+          <summary data-zh="检查手动排班 CSV">
+            Check a manual assignment CSV
+          </summary>
+          <p
+            data-zh="在导出的 CSV 中只改第一列的助理编号，从 1 连续编号。按当前剧目检查，路线和时间余量重新计算。"
+          >
+            Change only the track numbers in an exported CSV. Number from 1
+            without gaps. Routes and margins are recalculated against the
+            current plot.
+          </p>
+          <label for="manualFile" data-zh="选择排班表">Choose tracks CSV</label
+          ><input type="file" accept=".csv,text/csv" id="manualFile" />
+          <p id="result" role="status"></p>
+          <button id="corrected" hidden data-zh="↓ 重新计算的 CSV">
+            ↓ Recalculated CSV
+          </button>
+        </details>
+        <div class="scroll" role="region" tabindex="0" id="sheetTable"></div>
+      </section>
+      <footer class="flex">
+        <p data-zh="本页直接计算。刷新前请导出剧目。">
+          Calculated in your browser. Export the plot before reloading.
+        </p>
+        <div class="actions">
+          <button id="save" data-zh="剧目 JSON">Plot JSON</button
+          ><button id="proof" data-zh="报告 JSON">Report JSON</button>
+        </div>
+      </footer>
+    </main>
+    <dialog id="help" aria-labelledby="helpTitle">
+      <form method="dialog"><button class="close">×</button></form>
+      <h2 id="helpTitle" data-zh="试排一场演出">Plan a rehearsal</h2>
+      <p
+        data-zh="每行代表一位换装助理。色块表示固定的工作时间，斜线是按最短路线步行所需的时间。选中任务或用左右方向键查看路线及余量。"
+      >
+        Each row follows one dresser. Blocks show fixed calls. Stripes show
+        shortest walks starting immediately after a call. Select a block or use
+        the arrow keys to inspect the next move.
+      </p>
+      <p
+        data-zh="优化排班先减少人数，再让最紧的转场尽量宽裕，最后减少步行总时间。就近安排按开场时间把任务交给能赶到且路程最短的已有助理。"
+      >
+        Optimised minimises headcount, then maximises the tightest margin, then
+        minimises walking. Nearest free takes each call in start order and
+        reuses the closest available dresser.
+      </p>
+      <p
+        data-zh="试把模拟剧目的余量从 5 秒调到 18 秒。即便换装时间不重叠，助理也可能来不及转场。人数证明列出不能由同一人兼顾的任务。"
+      >
+        Try moving from 5 to 18 seconds on the example. Calls can conflict even
+        when their times do not overlap. The staffing proof lists assignments
+        that all need different people.
+      </p>
+      <p
+        data-zh="时间均从演出起点计算。助理可互换，首个任务前可就位。未计入休息、技能、通道拥堵或换装延误。请在彩排中核实时间。"
+      >
+        All times run from show start. Dressers are interchangeable and start in
+        position. Breaks, skills, congestion and delays are outside the model.
+        Check timings in rehearsal.
+      </p>
+    </dialog>
+    <dialog id="editor" aria-labelledby="editorTitle">
+      <form method="dialog"><button class="close">×</button></form>
+      <h2 id="editorTitle" data-zh="编辑剧目">Edit plot</h2>
+      <p
+        data-zh="每行一项，逗号分隔。名称以字母或数字开头，最多 24 字符。所有时间均为整数秒。"
+      >
+        One row per line. Separate fields with commas. Names start with a letter
+        or digit, up to 24 characters. Use whole seconds.
+      </p>
+      <label for="zones" data-zh="区域，1 至 16 个">Zones, 1 to 16</label
+      ><input id="zones" />
+      <label for="times" data-zh="步行秒数矩阵，行表示起点，列表示终点"
+        >Walking seconds, from each row to each column</label
+      ><textarea id="times" rows="4" spellcheck="false"></textarea>
+      <p data-zh="同区填 0，无直达填 -。允许经其他区域中转。">
+        Use 0 on the diagonal and - for no direct route. Indirect paths are
+        allowed.
+      </p>
+      <label for="calls" data-zh="任务，开始，结束，区域，人数（1–4）"
+        >Cue, start, end, zone, dressers (1–4)</label
+      ><textarea id="calls" rows="7" spellcheck="false"></textarea>
+      <p data-zh="按开始时间排列，最多 400 人次，结束时间不超过 86400。">
+        Sort by start time. Up to 400 assignments. End by 86400.
+      </p>
+      <label for="reserve" data-zh="预留秒数（0–3600）"
+        >Margin in seconds (0–3600)</label
+      ><input id="reserve" />
+      <label for="file" data-zh="导入剧目或原始报告 JSON"
+        >Import plot or original report JSON</label
+      ><input id="file" type="file" accept=".json,application/json" />
+      <p role="status" id="message"></p>
+      <div class="actions">
+        <button id="reset" data-zh="载入样例">Load example</button
+        ><button class="primary" id="apply" data-zh="生成排班">
+          Build tracks
+        </button>
+      </div>
+    </dialog>
+    <script type="module" src="./app.mjs"></script>
+  </body>
+</html>

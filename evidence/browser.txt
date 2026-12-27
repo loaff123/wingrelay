@@ -1,0 +1,4 @@
+PASS 1366 900 EN ZH, keyboard, margin, proof, print layout, JSON, CSV, CLI, reload, console
+PASS 390 844 EN ZH, keyboard, margin, proof, print layout, JSON, CSV, CLI, reload, console
+PASS 320 720 EN ZH, keyboard, margin, proof, print layout, JSON, CSV, CLI, reload, console
+PASS 768 1024 EN ZH, keyboard, margin, proof, print layout, JSON, CSV, CLI, reload, console
